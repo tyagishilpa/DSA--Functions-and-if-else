@@ -1,0 +1,11 @@
+function isEven(n){
+    if (n%2==0){
+        console.log("even");
+    }
+    else{
+        console.log("odd");
+    }
+}
+
+let n = 150;
+isEven(n);
